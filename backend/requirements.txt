@@ -14,6 +14,19 @@ ddgs>=7.0.0
 google-generativeai>=0.3.0
 
 # =============================================================================
+# Google Cloud Platform (GCP) Services
+# =============================================================================
+google-cloud-storage>=2.14.0           # Cloud Storage for distributed caching
+google-cloud-logging>=3.9.0             # Cloud Logging for production monitoring
+google-cloud-pubsub>=2.19.0             # Pub/Sub for async task processing
+google-cloud-secret-manager>=2.16.0     # Secret Manager for secure credential management
+google-cloud-firestore>=2.14.0          # Firestore for document storage
+google-cloud-ndb>=2.2.1                 # NDB for App Engine datastore
+google-api-python-client>=2.105.0       # Google APIs client library
+firebase-admin>=6.4.0                   # Firebase Admin SDK
+google-cloud-aiplatform>=1.56.0         # Vertex AI for embeddings and ML
+
+# =============================================================================
 # Testing (for local development and CI)
 # =============================================================================
 pytest>=7.4.0
